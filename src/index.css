@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="dark"] {
+  --bg-page:     #060e06;
+  --bg-card:     #0d1a0d;
+  --border:      #243324;
+
+  --text-primary:   #c8e6c8;
+  --text-muted:     #4a6b4a;
+  --text-faint:     #2a4a2a;
+
+  --accent-green:   #34d399;
+  --accent-orange:  #fb923c;
+  --accent-blue:    #60a5fa;
+  --accent-red:     #f87171;
+
+  --glow-green:  rgba(52, 211, 153, 0.35);
+  --glow-orange: rgba(251, 146, 60, 0.35);
+  --glow-blue:   rgba(96, 165, 250, 0.30);
+
+  --btn-on-border:  #4ade80;
+  --btn-on-text:    #4ade80;
+  --btn-off-border: #7f1d1d;
+  --btn-off-text:   #f87171;
+  --btn-dis-border: #2a2a2a;
+  --btn-dis-text:   #3a3a3a;
+}
+
+[data-theme="light"] {
+  --bg-page:     #f4f9f0;
+  --bg-card:     #ffffff;
+  --border:      #c8dfc8;
+
+  --text-primary:   #1a2e1a;
+  --text-muted:     #5a8a5a;
+  --text-faint:     #9ab99a;
+
+  --accent-green:   #16a34a;
+  --accent-orange:  #c2410c;
+  --accent-blue:    #1d4ed8;
+  --accent-red:     #dc2626;
+
+  --glow-green:  transparent;
+  --glow-orange: transparent;
+  --glow-blue:   transparent;
+
+  --btn-on-border:  #16a34a;
+  --btn-on-text:    #16a34a;
+  --btn-off-border: #b91c1c;
+  --btn-off-text:   #dc2626;
+  --btn-dis-border: #d4d4d4;
+  --btn-dis-text:   #aaaaaa;
+}
